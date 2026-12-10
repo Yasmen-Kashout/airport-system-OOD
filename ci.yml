@@ -1,0 +1,12 @@
+name: Milestone 1 repository check
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify Milestone 1 deliverables
+        run: bash scripts/check.sh
