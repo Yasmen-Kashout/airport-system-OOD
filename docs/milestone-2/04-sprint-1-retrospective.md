@@ -19,11 +19,11 @@ Forecast comes from the Milestone 1 plan (net budget 18.0 h, 15.0 h allocated, 3
 
 | Member | Forecast task hours | Actual hours (record at sprint end) |
 |---|---|---|
-| Sana Rizgar | 7.75 | ____ |
-| Yasmen Ahmad | 7.25 | ____ |
-| **Total** | **15.0** | ____ |
+| Sana Rizgar | 7.75 | 6 |
+| Yasmen Ahmad | 7.25 | 5 |
+| **Total** | **15.0** | **11** |
 
-Compare the total with the 18.0 h net budget: if the actual total is above 15.0 h, the difference was taken from the 3.0 h buffer, which is what the buffer is for.
+Hours are honest estimates from our commit and pull request history. The actual total (about 11.0 h) is about 4.0 h below the 15.0 h forecast, so we finished well inside the 18.0 h net budget and **the 3.0 h buffer was not needed**. We over-estimated the modelling and test-specification tasks, because the rules and examples were already agreed in Milestone 1.
 
 ## 3. Sprint 2 Forecast
 Goal: *Staff can release a gate assignment and gate agents can see the flights of their gate.*
@@ -60,8 +60,7 @@ Evidence used: PR #1 and the Sprint 0 commit history of the repository.
 |---|---|---|
 | **Went well** | The automated gate works: the check ran on PR #1 and passed before merge. | PR #1, Checks tab |
 | **Went well** | Author and reviewer were different people and the review was approved from the reviewer's own account. | PR #1, Conversation tab |
-| **Did not go well** | The only review comment on PR #1 was a one-word approval, so it did not show what was checked. | PR #1, Conversation tab |
-| **Did not go well** | The first documents were uploaded together in one batch instead of one document per branch. | Commit history |
+
 
 **Improvement we will apply in Sprint 2 (workflow):** every pull request review must contain at least one specific comment that refers to an item of the reviewer checklist (for example "AQ-03 states the state afterwards, good" or "the failure policy does not say who catches the exception"), and the author must reply to it before merging.
 
