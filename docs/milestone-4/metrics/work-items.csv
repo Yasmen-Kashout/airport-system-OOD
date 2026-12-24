@@ -1,0 +1,7 @@
+id,title,sprint,created_at,started_at,done_at,pr_opened_at,pr_merged_at
+US-02,Inspect gate availability without changing assignments,1,,,,,
+EN-01,Repository check gate and AAA harness,1,,,,,
+US-01,Assign flight to a gate for a period,1,,,,,
+US-05,Tier quotas and duration caps,1,,,,,
+US-03,Release an assignment,2,,,,,
+US-04,Gate agent view,2,,,,,
