@@ -10,3 +10,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: Verify Milestone 1 deliverables
         run: bash scripts/check.sh
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Compile and test the code
+        run: bash scripts/test.sh
