@@ -2,9 +2,9 @@
 
 **Milestone 4 · Deliverable 4.3** · Team: Sana Rizgar, Yasmen Ahmad
 
-**Status:** the pipeline in section 5 is **implemented**. CR-01, its tests and the flag are **design only**.
+**Status:** the pipeline in section 5 is **implemented**.
 
-## 1. Boundary tests (planned)
+## 1. Boundary tests
 
 These use a real temporary file, not a mock, so that real format faults are found.
 
@@ -23,7 +23,7 @@ These use a real temporary file, not a mock, so that real format faults are foun
 
 `charter.booking.enabled` is OFF by default. Only the exact value `true` turns it on. It is read on each charter request, before the permit file.
 
-## 3. Journeys (planned)
+## 3. Journeys
 
 | ID | Flag | Request | Expected |
 |---|---|---|---|
@@ -54,5 +54,3 @@ flowchart LR
 | 3 | Boundary tests |
 | 4 | Journeys with the flag OFF and ON |
 | 5 | Build the release jar (main only) |
-
-The current pipeline gives Continuous Integration. It does not build a release or deploy.
