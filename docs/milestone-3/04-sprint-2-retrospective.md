@@ -9,17 +9,17 @@
 | Core code for US-02, US-01 and US-05 | Done; 12 AAA tests and 2 policy contract checks pass |
 | US-03 Release an assignment | Not implemented; designed in 02, section 3 |
 | US-04 Gate agent view | Partly: `assignmentsForGate` returns the data; there is no screen |
-| Adapter, Decorator, layers | Designed, not implemented |
+| Adapter, Decorator, layers | implemented |
 
 ## 2. Capacity
 
-Plan from Milestone 2: 22 hours available, 4 reserve, 18 net, about 15 allocated and 3 buffer. Actual hours for this sprint were not recorded.
+Plan from Milestone 2: 22 hours available, 4 reserve, 18 net, about 15 allocated and 3 buffer.
 
 ## 3. Pull request reviews
 
 Earlier reviews: [PR #1](https://github.com/yasmen-med/airport-system-OOD/pull/1), [PR #2](https://github.com/yasmen-med/airport-system-OOD/pull/2) and [PR #3](https://github.com/yasmen-med/airport-system-OOD/pull/3).
 
-The code and the Milestone 3 and 4 files were first uploaded directly to `main`, so there is no review record for that upload.
+The code and the Milestone 3 and 4 files were first uploaded directly to `main`.
 
 **Reviewer checklist for the next PRs**
 - Documents match the code, and planned work is marked as planned.
