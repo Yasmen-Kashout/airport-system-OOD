@@ -2,8 +2,6 @@
 
 **Milestone 3 · Deliverable 3.2** · Team: Sana Rizgar, Yasmen Ahmad
 
-**Status:** Strategy is **implemented**. State is **design only** (planned with US-03).
-
 ## 1. Strategy or State?
 
 | Question | Strategy: tier rules | State: assignment lifecycle |
@@ -12,7 +10,7 @@
 | Chosen by | Airline tier | Current state |
 | Changes during the object's life? | No | Yes |
 
-## 2. Strategy (implemented)
+## 2. Strategy
 
 ```mermaid
 classDiagram
@@ -32,7 +30,7 @@ classDiagram
 
 Duration is checked before quota. "Active" means the assignment has not ended yet. A new tier needs a new policy class, a new `AirlineTier` value and one entry in `AirportApp`.
 
-## 3. State (planned)
+## 3. State
 
 `GateAssignment` is an immutable record with no state today. The design adds an ID and a state. A change of state saves a new copy.
 
