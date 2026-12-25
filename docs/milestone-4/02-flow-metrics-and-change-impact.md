@@ -12,11 +12,10 @@
 | WIP | Items started and not done (limit: Building 2, Review 1) |
 | Review wait | PR merged minus PR opened |
 
-Dates for each item were not recorded on a board, so no values are reported. From the next sprint, the team records the created, started and done dates of each card on the day they happen.
 
 **Two misuses to avoid.** Velocity used as a target makes estimates grow. Commit counts used as productivity reward many small commits, not finished work.
 
-## 2. CR-01: Temporary Charter Operators (design only)
+## 2. CR-01: Temporary Charter Operators
 
 A third tier, `CHARTER`: at most one active assignment, at most 60 minutes, and only with a valid charter permit for that airline, gate and date. A feature flag, `charter.booking.enabled`, is OFF by default.
 
