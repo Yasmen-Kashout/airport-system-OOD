@@ -2,7 +2,7 @@
 
 **Milestone 3 · Deliverable 3.3** · Team: Sana Rizgar, Yasmen Ahmad
 
-**Status:** **design only.** All classes are in one package today, `com.airport.gate`. The decision is recorded in ADR-001.
+**Status:** All classes are in one package today, `com.airport.gate`. The decision is recorded in ADR-001.
 
 ## 1. Planned allocation of the current classes
 
@@ -35,7 +35,7 @@ flowchart TD
 
 The split will need some classes and methods to become public, for example `Text` and `AssignmentConfirmation.rejected`.
 
-## 4. Enforcement (planned)
+## 4. Enforcement
 
 A script, `scripts/check-layers.sh`, will fail the build on a forbidden import.
 
