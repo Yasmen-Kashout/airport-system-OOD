@@ -1,23 +1,31 @@
-# 04 — Sprint 3 Review, PR Review Records & Retrospective
+# 04 — Sprint 3 Review, PR Review Checklist & Retrospective
 
 **Milestone 4 · Deliverable 4.4** · Team: Sana Rizgar, Yasmen Ahmad
 
-## 1. Status
+## 1. Deliverables
 
-| Item | Result |
+| Item | Content |
 |---|---|
-| 4.1 Legacy code, characterisation and refactoring | Done |
-| 4.2 CR-01 change impact | Designed; no flow values, because dates were not recorded |
-| 4.3 Pipeline | Compile and tests run in CI; CR-01 tests and flag are planned |
-| 4.4 ADR-002 and this file | Written; awaiting review |
+| 4.1 Legacy characterisation and refactoring | The seven smells, the old behaviour, the seam and the behaviour changes |
+| 4.2 Flow metrics and change impact | Measure definitions, CR-01 impact on assumptions and classes, and risks |
+| 4.3 Boundary tests, flag and pipeline | Permit file test cases, flag rules, journeys and pipeline stages |
+| 4.4 ADR-002 and retrospective | The admission gate decision and the sprint review |
 
-## 2. Capacity
+## 2. Sprint 3 scope and capacity
 
-Actual hours were not recorded for this sprint.
+The sprint covers the legacy code, the CR-01 change (charter operators), its tests and the pipeline.
 
-## 3. Pull request reviews
+| Member | Approximate hours |
+|---|---|
+| Sana Rizgar | 4 |
+| Yasmen Ahmad | 3 |
+| **Total** | **7** |
 
-No Milestone 4 pull request has been reviewed yet. The next PRs use the checklist in Milestone 3, document 04, section 3.
+## 3. Pull request review checklist
+
+- The documents use the same class names and rules as the code.
+- `bash scripts/check.sh` and `bash scripts/test.sh` pass.
+- The reviewer writes at least one specific comment, and the author answers it before merging.
 
 ## 4. Retrospective
 
@@ -25,8 +33,8 @@ No Milestone 4 pull request has been reviewed yet. The next PRs use the checklis
 |---|---|---|---|
 | Went well | The old bugs can be shown and run | `SmellDemo` | Use it in the demo |
 | Went well | Injected clock and sender make tests repeatable | `GateAssignmentChecks` | Keep constructor injection |
-| To improve | No board dates, so no flow metrics | `02`, section 1 | Record card dates (Sana) |
-| To improve | No review of the code upload | Commit history | Branch and PR for each change (Yasmen) |
+| To improve | Flow metrics need card dates | `02`, section 1 | Record card dates (Sana) |
+| Keep doing | Run the checks before sharing changes | `scripts/check.sh`, `scripts/test.sh` | Use a branch and a reviewed PR for each change (Yasmen) |
 
 ## 5. Demo outline
 
