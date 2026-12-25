@@ -13,7 +13,7 @@
 | Storage | `AssignmentStore`, implemented by `InMemoryAssignmentStore` |
 | Wiring | `AirportApp` |
 
-## 2. Adapter (planned)
+## 2. Adapter
 
 **Problem.** The tier really comes from the airline registry, a legacy system with its own text format. Today a caller can claim Priority.
 
@@ -49,7 +49,7 @@ Nothing is stored or sent for the last three rows.
 
 **Assumptions to confirm.** A-6: 2-second timeout, one attempt. A-7: the format above. A-8: this design gives a tier per airline, but A-1 (Milestone 1) describes Priority by flight type.
 
-## 3. Decorator (planned)
+## 3. Decorator
 
 **Problem.** There is no record of whether a notice was sent or failed.
 
@@ -70,7 +70,7 @@ classDiagram
 
 It logs the attempt, calls the wrapped sender, logs the result and passes any `NotificationException` on. The Milestone 2 failure policy therefore stays the same.
 
-## 4. Composition root (implemented)
+## 4. Composition root
 
 `AirportApp` is the only application class that creates the parts:
 
